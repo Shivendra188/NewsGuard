@@ -1,0 +1,22 @@
+@"
+# Python
+backend/.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Database and temporary files
+*.db
+*.sqlite3
+*.log
+.cache/
+"@ | Set-Content -Encoding UTF8 .gitignore
